@@ -1,0 +1,26 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.swo
+
+workdir/
+outputs/
+results/
+
+*.svs
+*.tif
+*.tiff
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# IDE and OS files
+.trae/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
